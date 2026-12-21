@@ -45,34 +45,34 @@ export const projects: Project[] = [
     featured: true,
     year: "2026"
   },
-  // {
-  //   slug: "studio-dashboard",
-  //   title: "Studio Dashboard",
-  //   category: "Product concept",
-  //   status: "Demo",
-  //   description:
-  //     "A proposed workspace for bringing project activity, tasks, and team updates into one view.",
-  //   longDescription:
-  //     "Studio Dashboard is a concept project. Add screenshots, prototype links, feature notes, and a clear explanation of what is interactive in the demo before publishing it as a public showcase.",
-  //   image: "/projects/studio-dashboard.svg",
-  //   technologies: ["Next.js", "TypeScript", "UI concept"],
-  //   featured: false,
-  //   year: "Concept"
-  // },
-  // {
-  //   slug: "concept-graph",
-  //   title: "Concept Graph",
-  //   category: "E-commerce concept",
-  //   status: "In development",
-  //   description:
-  //     "An exploration of a clean storefront experience for product discovery and shopping.",
-  //   longDescription:
-  //     "Concept Graph is an in-development project. This page can be updated with its goals, design previews, technology choices, and launch information when those details are ready.",
-  //   image: "/projects/concept-graph.svg",
-  //   technologies: ["React", "Next.js", "E-commerce"],
-  //   featured: false,
-  //   year: "In progress"
-  // }
+  {
+    slug: "school-digital-twin",
+    title: "School Digital Twin",
+    category: "Uni-Management concept",
+    status: "Demo",
+    description:
+      "A smart digital representation of a school designed to connect academic activities, resources, people, and operations in one unified environment.",
+    longDescription:
+      "School Digital Twin is a concept project. Add screenshots, prototype links, feature notes, and a clear explanation of what is interactive in the demo before publishing it as a public showcase.",
+    image: "/projects/schooldigitaltwin.mp4",
+    technologies: ["Next.js", "TypeScript", "UI concept"],
+    featured: false,
+    year: "Concept"
+  },
+  {
+    slug: "concept-graph",
+    title: "Concept Graph",
+    category: "Code Learning with concept",
+    status: "In development",
+    description:
+      "A visual knowledge-mapping experience designed to connect concepts, uncover relationships, and make learning more structured and interconnected.",
+    longDescription:
+      "Concept Graph is an in-development project. This page can be updated with its goals, design previews, technology choices, and launch information when those details are ready.",
+    image: "/projects/concept-graph.mp4",
+    technologies: ["React", "Next.js", "E-commerce"],
+    featured: false,
+    year: "In progress"
+  }
 ];
 
 export const featuredProjects = projects.filter((project) => project.featured);

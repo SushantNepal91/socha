@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -26,12 +29,63 @@ button, input, textarea, select { font: inherit; }
 .logo-wordmark { display: flex; flex-direction: column; gap: 2px; }
 .logo-wordmark strong { font-size: 13px; letter-spacing: .16em; }
 .logo-wordmark small { font-size: 8px; letter-spacing: .22em; color: #777d8d; }
-.desktop-nav { display: flex; align-items: center; gap: 38px; margin-left: 70px; }
-.desktop-nav a, .nav-cta { font-size: 13px; font-weight: 600; transition: color .2s; }
-.desktop-nav a { color: #656b79; }
-.desktop-nav a:hover, .text-link:hover { color: var(--violet); }
-.nav-cta { display: inline-flex; align-items: center; gap: 10px; padding: 12px 17px; border: 1px solid var(--line); border-radius: 99px; }
-.nav-cta:hover { background: var(--ink); color: white; border-color: var(--ink); }
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: auto;
+  margin-right: 35px;
+}
+
+.desktop-nav a,
+.nav-cta {
+  font-size: 16px;
+  font-weight: 600;
+  transition: color .25s ease;
+}
+
+.desktop-nav a {
+  position: relative;
+  color: #656b79;
+  padding: 8px 0;
+}
+
+/* Animated underline */
+.desktop-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 2px;
+  width: 100%;
+  height: 2px;
+  background: var(--violet);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s ease;
+}
+
+.desktop-nav a:hover {
+  color: var(--ink);
+}
+
+.desktop-nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+}
+
+.nav-cta:hover {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
 .mobile-menu-button, .mobile-nav { display: none; }
 .hero-section { position: relative; overflow: hidden; min-height: 690px; color: white; background: #10131d; }
 .hero-content { position: relative; min-height: 690px; display: flex; align-items: center; }
