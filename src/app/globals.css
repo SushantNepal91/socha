@@ -97,14 +97,14 @@ button, input, textarea, select { font: inherit; }
 .gradient-text { background: linear-gradient(100deg, #a8a0ff 0%, #7bcbeb 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-description { max-width: 490px; margin: 30px 0 0; color: #a9afbd; font-size: 16px; line-height: 1.8; }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 35px; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 49px; padding: 0 20px; border-radius: 99px; font-size: 12px; font-weight: 700; transition: transform .2s, background .2s, border-color .2s; cursor: pointer; border: 1px solid transparent; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 49px; padding: 0 20px; border-radius: 99px; font-size: 15px; font-weight: 700; transition: transform .2s, background .2s, border-color .2s; cursor: pointer; border: 1px solid transparent; }
 .button:hover { transform: translateY(-2px); }
 .button-primary { color: white; background: var(--violet); }
 .button-primary:hover { background: #6254e9; }
 .button-outline { border-color: var(--line); background: transparent; }
 .button-outline:hover { border-color: var(--ink); }
 .button-light { background: white; color: var(--ink); }
-.text-link { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; transition: color .2s; }
+.text-link { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; transition: color .2s; }
 .hero-section .text-link { color: #e5e7ef; }
 .hero-art { position: absolute; width: 48%; height: 520px; right: -20px; top: 76px; }
 .art-grid { position: absolute; inset: 25px 0 25px 20px; opacity: .2; background-image: linear-gradient(rgba(255,255,255,.13) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.13) 1px, transparent 1px); background-size: 34px 34px; mask-image: radial-gradient(ellipse, black 20%, transparent 72%); }
